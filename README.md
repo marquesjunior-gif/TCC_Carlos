@@ -17,7 +17,7 @@ a regressão logística como referência.
 
 ## Como rodar
 
-- R (testado na versão 4.5.0) e Java 64 bits, usado pelo RWeka.
+- R (testado na versão 4.6.2) e Java 64 bits, usado pelo RWeka.
 - Pacotes: mlbench, rpart, rpart.plot, RWeka, randomForest, pROC, ggplot2,
   knitr, microbenchmark e MASS.
 - O ID3 vem do pacote `simpleEducationalLearningSchemes` do Weka. Os comandos
